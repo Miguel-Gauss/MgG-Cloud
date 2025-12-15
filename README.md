@@ -1,4 +1,4 @@
-#  VM Cloud Management Platform
+#  MgG-Cloud
 
 Plateforme complète de gestion de machines virtuelles KVM avec interface web moderne.
 
